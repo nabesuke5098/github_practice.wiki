@@ -1,0 +1,1 @@
+[カスタムフッター](https://google.com)
